@@ -1,21 +1,19 @@
+import IconRow from '../components/IconRow'
+
 export default function Footer() {
   return (
-    <footer className="relative z-[80] border-t border-card-border bg-bg py-8">
-      <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-4 px-6 text-sm text-muted sm:flex-row sm:justify-between">
-        <div className="flex flex-wrap items-center justify-center gap-4 sm:justify-start">
-          <span className="font-semibold text-text">Lourens van der Zee</span>
-          <a
-            href="mailto:connect@lourensvanderzee.com"
-            className="transition-colors hover:text-text"
-          >
-            connect@lourensvanderzee.com
+    <footer className="bg-navy py-14 text-mist">
+      <div className="wrap flex flex-col items-center gap-6 text-center">
+        <IconRow />
+        <p>Lourens van der Zee, Product Owner in Berlin</p>
+        <nav className="flex gap-6 text-sm text-mist/65" aria-label="Legal">
+          <a href="/impressum.html" className="hover:text-mist">
+            Impressum
           </a>
-        </div>
-        <div className="flex items-center gap-4">
-          <a href="/impressum.html" className="transition-colors hover:text-text">Impressum</a>
-          <a href="/datenschutz.html" className="transition-colors hover:text-text">Datenschutz</a>
-        </div>
-        <span>&copy; {new Date().getFullYear()} All rights reserved.</span>
+          <a href="/datenschutz.html" className="hover:text-mist">
+            Datenschutz
+          </a>
+        </nav>
       </div>
     </footer>
   )
